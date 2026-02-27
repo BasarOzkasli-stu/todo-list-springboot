@@ -1,1 +1,5 @@
-com\yasaruniversity\mywebapp\controller\HelloController.class
+com\yasaruniversity\mcpserverproject\repository\TaskRepository.class
+com\yasaruniversity\mcpserverproject\service\TaskService.class
+com\yasaruniversity\mcpserverproject\controller\TaskController.class
+com\yasaruniversity\mcpserverproject\McpServerProjectApplication.class
+com\yasaruniversity\mcpserverproject\model\Task.class

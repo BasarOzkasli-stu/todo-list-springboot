@@ -1,4 +1,5 @@
-C:\Users\basar\IdeaProjects\MyWebApp\src\main\java\com\yasaruniversity\mywebapp\controller\CalculatorController.java
-C:\Users\basar\IdeaProjects\MyWebApp\src\main\java\com\yasaruniversity\mywebapp\controller\HelloController.java
-C:\Users\basar\IdeaProjects\MyWebApp\src\main\java\com\yasaruniversity\mywebapp\controller\HomeController.java
-C:\Users\basar\IdeaProjects\MyWebApp\src\main\java\com\yasaruniversity\mywebapp\MyWebAppApplication.java
+C:\Users\basar\IdeaProjects\McpServerProject\src\main\java\com\yasaruniversity\mcpserverproject\controller\TaskController.java
+C:\Users\basar\IdeaProjects\McpServerProject\src\main\java\com\yasaruniversity\mcpserverproject\McpServerProjectApplication.java
+C:\Users\basar\IdeaProjects\McpServerProject\src\main\java\com\yasaruniversity\mcpserverproject\model\Task.java
+C:\Users\basar\IdeaProjects\McpServerProject\src\main\java\com\yasaruniversity\mcpserverproject\repository\TaskRepository.java
+C:\Users\basar\IdeaProjects\McpServerProject\src\main\java\com\yasaruniversity\mcpserverproject\service\TaskService.java
