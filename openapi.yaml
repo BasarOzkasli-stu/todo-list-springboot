@@ -1,0 +1,110 @@
+openapi: 3.0.3
+info:
+  title: Todo List API
+  description: Spring Boot tabanlı Todo List uygulaması için CRUD API dokümantasyonu.
+  version: 1.0.0
+servers:
+  - url: http://localhost:8080
+    description: Yerel geliştirme ortamı
+paths:
+  /api/tasks:
+    get:
+      summary: Tüm görevleri listele
+      responses:
+        '200':
+          description: Görev listesi başarıyla getirildi
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Task'
+    post:
+      summary: Yeni görev oluştur
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TaskInput'
+      responses:
+        '201':
+          description: Görev yaratıldı
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Task'
+        '400':
+          description: Doğrulama (validation) hatası
+  '/api/tasks/{id}':
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+    get:
+      summary: Belirli bir görevi getir
+      responses:
+        '200':
+          description: Görev bulundu
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Task'
+        '404':
+          description: Görev bulunamadı
+    put:
+      summary: Mevcut bir görevi güncelle
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TaskInput'
+      responses:
+        '200':
+          description: Görev başarıyla güncellendi
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Task'
+        '404':
+          description: Görev bulunamadı
+        '400':
+          description: Doğrulama (validation) hatası
+    delete:
+      summary: Görevi sil
+      responses:
+        '204':
+          description: Görev başarıyla silindi
+        '404':
+          description: Görev bulunamadı
+
+components:
+  schemas:
+    Task:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+          readOnly: true
+        title:
+          type: string
+          maxLength: 255
+        completed:
+          type: boolean
+    TaskInput:
+      type: object
+      required:
+        - title
+      properties:
+        title:
+          type: string
+          maxLength: 255
+          description: Görev adı boş olamaz
+        completed:
+          type: boolean
+          default: false
